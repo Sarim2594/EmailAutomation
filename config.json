@@ -1,0 +1,9 @@
+{
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 465,
+  "smtp_user": "",
+  "smtp_password": "",
+  "from_name": "",
+  "use_ssl": true,
+  "rate_limit_seconds": 1
+}
